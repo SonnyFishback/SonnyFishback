@@ -1,18 +1,19 @@
-# Welcome to my GitHub!
+# Hi, I'm Sonny
 
-## Hi, my name is Sonny.
+**Full-stack engineer specializing in AI platform engineering.**
 
-I am a highly skilled and motiviated software professional with seven years of experience in designing, developing and maintaining robust software applications.
+I build end-to-end software, from product-facing applications to the platforms and cloud infrastructure behind them.
 
-My experience includes starting projects at start ups, contributing to large scale projects for fortune 50 companies, as well as contrubuting to existing code bases in the open source community.
+## Focus
 
-I take pride in my track record of delivering high-quality software solutions as an employee and in my freelance work. I am also a quick learner and have experience with a range of  technologies, including Python, JavaScript, Swift, Vue.js, React.js, GCP, Azure and Amazon Web Services.
+- AI platform engineering
+- Full-stack applications and developer tooling
+- Cloud and serverless systems
 
-### Some of the technologies I look forward to growing my skillset in this year are:
+## Technologies
 
- - AWS CDK
- - WebContainers
- - Svelte 5
- - Open Source AI/ML Models
- - Google Cloud Platform
- - SvelteKit 3
+Python · JavaScript/TypeScript · Svelte · React · Vue · Swift · AWS · Azure · Google Cloud Platform
+
+## More
+
+[Portfolio](https://sonnyfishback.com)
